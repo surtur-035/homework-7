@@ -29,8 +29,12 @@ public class Main {
 
         System.out.println("Задание 3");
         int peopleInY = 12_000_000;
+        int bornInY = 17;
+        int deathInY = 8;
         for (i = 1; i <= 10; i ++){
-            peopleInY = peopleInY + (peopleInY / 1000 * 17) - (peopleInY / 1000 / 8);
+            int births = peopleInY * bornInY / 1000;
+            int deaths = peopleInY * deathInY / 1000;
+            peopleInY = peopleInY + births - deaths;
             System.out.println("Год " + i + ", численность населения составляет " + peopleInY);
         }
 
@@ -67,19 +71,19 @@ public class Main {
         }
 
         System.out.println("Задание 7");
-        for (int dayOfMonth = 1; dayOfMonth <= 31; dayOfMonth++){
-            if (dayOfMonth % 7 == 0) {
-                System.out.println("Сегодня пятница, " + (dayOfMonth - 2) + "-е число. Необходимо подготовить отчет");
-            }
+        int daysInMonth = 31;
+        int dayOfMonth = 5;
+        for (; dayOfMonth <= daysInMonth; dayOfMonth = dayOfMonth + 7) {
+            System.out.println("Сегодня пятница, " + dayOfMonth + "-е число. Необходимо подготовить отчет");
         }
 
         System.out.println("Задание 8");
         int year = 2025;
         int initialYear = year - 200;
         int finalYear = year + 100;
-        for (i = 0; i < finalYear; i = i + 79){
-            if (i >= initialYear && i <= finalYear){
-                System.out.println(i);
+        for (int cometYear = 0; cometYear <= finalYear; cometYear = cometYear + 79) {
+            if (cometYear >= initialYear && cometYear <= finalYear) {
+                System.out.println(cometYear);
             }
         }
 
